@@ -1,0 +1,223 @@
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f7f4f4;
+    margin: 0;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* BANNER */
+.banner {
+    object-position: top;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+        border-bottom: 4px solid #ff6f61;
+}
+
+/* TÍTULO */
+h1 {
+    margin-bottom: 10px;
+}
+
+/* CARDS */
+.conteiner {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    width: 220px;
+    background-color: rgb(255, 255, 255);
+    padding: 12px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* SOBRE */
+.about {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.about p {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    font-size: 18px;
+}
+
+/* BOTÃO WHATSAPP */
+.whatsapp {
+    font-size: 45px;
+    color: #25D366;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    color: #1ebe5d;
+    transform: scale(1.2);
+}
+button {
+    background-color: #43e01b;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 5px 0 rgba(97, 97, 97, 0.5);
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:active{
+    transform: translateY(4px);
+
+    box-shadow: 0 0 0;
+
+}
+header{
+    display: flex;
+
+    justify-content: flex-end;
+
+    padding: 5px 20px;
+}
+
+.carrinho{
+    width: 40px;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #fff5ef;
+
+    margin: 0;
+
+    padding: 30px;
+}
+h1{
+    text-align: center;
+
+    color: #8B4513;
+
+    font-size: 40px;
+}
+#lista-carrinho{
+    background-color: white;
+
+    border-radius: 10px;
+
+    padding: 10px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    list-style: none;
+     width: 1000px;
+
+    margin: auto;
+}
+#lista-carrinho li{
+    padding: 15px;
+
+    border-bottom: 1px solid #ddd;
+
+    font-size: 20px;
+}
+#total{
+    margin-top: 30px;
+
+    color: #060606;
+
+    font-size: 30px;
+
+    text-align: right;
+
+     margin-right: 250px;
+}
+.item-carrinho{
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px;
+}
+.item-carrinho button{
+
+    width: 30px;
+
+    height: 35px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: rgba(214, 26, 26, 0.771);
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+.item-carrinho button{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.finalizar{
+
+    width: 300px;
+
+    height: 80px;
+
+    font-size: 25px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    background-color: rgb(27, 165, 64);
+
+    color: white;
+
+    cursor: pointer;
+
+}
+.finalizar{
+    position: relative;
+
+    left: 250px;
+
+    top: -90px;
+}
+.finalizar:active{
+    transform: translateY(4px);
+
+    box-shadow: 0 0 0;
+}
